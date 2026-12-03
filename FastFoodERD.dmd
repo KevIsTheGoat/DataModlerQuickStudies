@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="FastFoodERD" id="4CEEA2C8-AB33-95AB-0C65-BA1791A2A2FC" version="3.5">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 15:24:36 UTC</createdTime>
+<ownerDesignName>GlobalFastFoodsERD</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>4CEEA2C8-AB33-95AB-0C65-BA1791A2A2FC</designId>
+</OSDM_Design>

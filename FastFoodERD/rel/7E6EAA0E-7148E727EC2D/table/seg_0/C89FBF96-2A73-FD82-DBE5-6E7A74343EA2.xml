@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C89FBF96-2A73-FD82-DBE5-6E7A74343EA2" name="PROMOTIONAL_MENU">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>93390324-16DD-F453-10B5-06F32C5435A5</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODE" id="D7761164-AEE1-74A4-482B-1E627506759B">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>9686F08E-C603-61C8-88D8-B98621DA3BA9</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NAME" id="3F84CC67-5F5E-DE4F-557B-C7811B059577">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>4672E702-6700-F4B0-44B1-257B71D95485</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="START_DATE" id="AEF3B993-342E-C89E-CE69-268D442D4B7D">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>A4F72550-4BA1-A778-6E56-7DCD789DD785</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="END_DATE" id="7AAB31A5-7672-98D0-CC66-4DDB213E8409">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>F76C66A3-404A-DA40-FF2F-BF7927FBDD18</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GIVE_AWAY" id="00794523-64FB-2865-4888-2807321C19EB">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>27228748-EF93-2DCF-2E46-05B2061F4E55</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="319BC752-9F5F-8694-64D0-5AC5C4E6599C" name="PROMOTIONAL_MENU_PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>EA209632-0789-C36A-906D-4761474A1B8C</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D7761164-AEE1-74A4-482B-1E627506759B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

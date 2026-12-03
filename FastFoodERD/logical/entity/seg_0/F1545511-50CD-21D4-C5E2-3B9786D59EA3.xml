@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F1545511-50CD-21D4-C5E2-3B9786D59EA3" name="ORDER">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 15:37:25 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ORDER NUMBER" id="83E387DA-3EC3-FC03-8510-772AC552CB40">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:05:29 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ORDER DATE" id="586B9331-B4B1-8049-FDBE-B897EE6BEDB0">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:05:29 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ORDER TOTAL" id="43249672-D833-BD8C-5A67-139268300235">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:05:29 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID" id="04DC4085-AA66-2D69-2BF9-90A8AD8F45A1">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:49:04 UTC</createdTime>
+<generatorID>1D3FB8A2-A1E8-2C41-8E48-95491E9A4CF7</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<referedAttribute>CBC1EC18-0A8A-6E57-B75C-C0B8E3FA1439</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ORDER NUMBER1" id="60E41C5D-B079-6F5B-04F6-ACD90BD234E9">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:37:55 UTC</createdTime>
+<generatorID>10854891-FBC6-0045-971F-D04B34788F76</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>83E387DA-3EC3-FC03-8510-772AC552CB40</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID1" id="C52A5132-7246-995E-9523-3DE761EF56E4">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:38:10 UTC</createdTime>
+<generatorID>316BDC8D-5299-7190-D2C3-962428AD510A</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<referedAttribute>800E82BE-E56B-ACAD-D50E-C209D3A97C9F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E0482598-91DB-1720-95F1-42619195515E" name="ORDER PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:05:53 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>83E387DA-3EC3-FC03-8510-772AC552CB40</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

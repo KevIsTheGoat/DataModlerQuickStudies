@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C56DC239-507F-D3E4-FDEC-59F365414CC4" name="SHIFT ASSIGNMENT">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:38:44 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="SHIFT ASSIGN DATE" id="7B6ADA42-A3C1-20FE-310B-12B3F3970AB2">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:38:55 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CODE" id="3B78F375-386A-25BA-7310-F4960D6380C7">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:31:42 UTC</createdTime>
+<generatorID>D3E5C94C-0004-E733-4E0A-1563F2D3E540</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<referedAttribute>7200D572-C628-4A12-F635-C4F3411582F0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="15323D0A-5104-57C5-DC0A-7616E1FBE1A4" name="SHIFT ASSIGNMENT PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:39:11 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7B6ADA42-A3C1-20FE-310B-12B3F3970AB2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

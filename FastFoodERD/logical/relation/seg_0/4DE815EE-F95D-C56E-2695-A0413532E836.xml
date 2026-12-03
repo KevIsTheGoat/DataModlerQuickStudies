@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_9" directorySegmentName="seg_0" id="4DE815EE-F95D-C56E-2695-A0413532E836">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:57:09 UTC</createdTime>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<sourcePk>0EF2AD75-CD8E-DDED-EC8B-ECA1CBE530F0</sourcePk>
+<arc>9B568A22-8CD6-BF98-13C1-F4D1BB42AFB9</arc>
+<identifying>true</identifying>
+<nameOnSource>Contains</nameOnSource>
+<nameOnTarget>Listed On</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>463AB8E0-55D2-DA46-7714-9F7F5F0D8E2B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>945FDA95-88A3-FE48-1E91-6EADDD737379</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

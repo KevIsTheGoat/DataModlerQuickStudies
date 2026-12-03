@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="75F58A2A-6609-AFAD-D1FF-F3EF2D62321C" containerWithKeyObject="DAF3F10D-E161-F124-6252-B32BD7849AD2" localFKIndex="3EEE64B9-6500-2B5B-4E6B-8877D4FB3D18" name="ORDER_TAKER_STAFF_FK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>9C37B66E-9E7D-5842-8079-B214AE1D0533</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<referredTableLongName>STAFF</referredTableLongName>
+<arc>1741DC50-61F8-6818-BF31-7394D44EEF80</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>7546C2E3-937E-01EB-8289-70EB2C134ABB</referredTableID>
+<keyObject>C564B81D-A8A1-B574-3E2D-5B043C6A4D7E</keyObject>
+<referredKeyID>C564B81D-A8A1-B574-3E2D-5B043C6A4D7E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

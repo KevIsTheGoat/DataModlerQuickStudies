@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="9B568A22-8CD6-BF98-13C1-F4D1BB42AFB9" name="Arc_1">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:57:26 UTC</createdTime>
+<ownerDesignName>GlobalFastFoodsERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<entity>945FDA95-88A3-FE48-1E91-6EADDD737379</entity>
+<relations>
+<relationID>D12DB72A-813E-8A8E-F41B-BF9A13DD36FC</relationID>
+<relationID>4DE815EE-F95D-C56E-2695-A0413532E836</relationID>
+</relations>
+</Arc>

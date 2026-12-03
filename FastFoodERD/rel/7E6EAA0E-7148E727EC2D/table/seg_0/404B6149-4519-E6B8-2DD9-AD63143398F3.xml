@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="404B6149-4519-E6B8-2DD9-AD63143398F3" name="MANAGER">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>FFCDE225-DE4E-8EDC-A903-1E902AA9E5CE</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID" id="316E632E-F148-1134-460D-F1973DEAC125">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>800E82BE-E56B-ACAD-D50E-C209D3A97C9F</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EF3F1E07-F1B6-6858-CDC8-CBAB8A7C66D6" referredColumn="23AB302B-01F6-FE75-50DB-D5018FB0AFD3"/>
+</associations>
+</Column>
+<Column name="Budget" id="76C7B030-CEEF-A820-4355-612E84305A8D">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>D5D000F2-6D35-1FA7-D7E3-D4CD0E845344</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TARGET_REVENIE" id="7C86A830-4C63-583D-0C9B-8FBE6E9FA275">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>F2F8AC63-2758-5DA0-C554-45CD88842853</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="742E8A60-07D7-740E-0540-5C72C63EB5F0" name="MANAGER_PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>71BD372A-DE13-124B-6CF2-3BF277BEF384</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="316E632E-F148-1134-460D-F1973DEAC125"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DFF0B354-670C-A5EF-98E0-7C1A05A20663" name="MANAGER_STAFF_FK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>9055FC70-A21B-A15F-3DFF-1E2F0C6E278D</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="316E632E-F148-1134-460D-F1973DEAC125"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="76F677B0-D3BF-6C5B-7473-AC0A9B19473B" name="COOK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>D83D8150-267A-23A9-91CE-48D72D13491F</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID" id="8381BDF1-A92F-A630-8B88-8248E0CFD163">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>800E82BE-E56B-ACAD-D50E-C209D3A97C9F</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="216B40A9-7DEB-225A-57E8-62BD0B101619" referredColumn="23AB302B-01F6-FE75-50DB-D5018FB0AFD3"/>
+</associations>
+</Column>
+<Column name="Training" id="AF260982-776C-8FF2-127C-25087C1B1C5C">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>799EEB8A-C39D-3F18-A5AA-D6D32C7F3FF9</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EB9A6885-12E8-B96C-16C2-6E9249A4A9C3" name="COOK_PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>71BD372A-DE13-124B-6CF2-3BF277BEF384</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8381BDF1-A92F-A630-8B88-8248E0CFD163"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E28652A4-7C08-D415-A68D-1D12380824E5" name="COOK_STAFF_FK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>409CEC90-A5B0-E5CC-C18D-C4C8C7D45599</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8381BDF1-A92F-A630-8B88-8248E0CFD163"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

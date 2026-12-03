@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<InheritanceRelation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_3" directorySegmentName="seg_0" id="409CEC90-A5B0-E5CC-C18D-C4C8C7D45599">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 16:54:32 UTC</createdTime>
+<ownerDesignName>GlobalFastFoodsERD</ownerDesignName>
+<engineerTo>
+<item key="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>55AF5D7A-3422-A2DB-0019-F60B398F314B</sourceEntity>
+<targetEntity>D83D8150-267A-23A9-91CE-48D72D13491F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</InheritanceRelation>

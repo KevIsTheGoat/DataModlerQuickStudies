@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="7E6EAA0E-85FB-B536-6E5E-7148E727EC2D" mainViewID="3D914B2E-F57F-766A-AF15-2F2E7213E5DF">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 15:24:36 UTC</createdTime>
+<ownerDesignName>GlobalFastFoodsERD</ownerDesignName>
+<shouldBeOpen>true</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>

@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2861E85F-740E-C107-E66D-595790417739" name="SHIFT_ASSIGNMENT">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>C56DC239-507F-D3E4-FDEC-59F365414CC4</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SHIFT_ASSIGN_DATE" id="1267303B-3AE1-1ED6-8B8F-FC2659D7B2AC">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>7B6ADA42-A3C1-20FE-310B-12B3F3970AB2</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SHIFT_CODE" id="F1048821-5E6E-FB17-1F23-F3944E86B885">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>3B78F375-386A-25BA-7310-F4960D6380C7</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EB900E77-4620-705C-A437-27CB1B8BA17E" referredColumn="233DA234-48C1-573B-9698-D1DD4B3EE8B8"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D63FE95D-D63C-8EC6-F87F-E928D686692A" name="SHIFT_ASSIGNMENT_PK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>15323D0A-5104-57C5-DC0A-7616E1FBE1A4</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1267303B-3AE1-1ED6-8B8F-FC2659D7B2AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6F11C7BC-D6F0-29A8-F094-A0545ABC5FE3" name="SHIFT_ASSIGNMENT_SHIFT_FK">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<generatorID>D3E5C94C-0004-E733-4E0A-1563F2D3E540</generatorID>
+<ownerDesignName>FastFoodERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F1048821-5E6E-FB17-1F23-F3944E86B885"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

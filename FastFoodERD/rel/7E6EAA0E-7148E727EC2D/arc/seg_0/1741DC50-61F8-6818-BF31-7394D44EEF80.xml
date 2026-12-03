@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="1741DC50-61F8-6818-BF31-7394D44EEF80" name="FKArc_1">
+<createdBy>0614010433</createdBy>
+<createdTime>2026-10-19 17:40:47 UTC</createdTime>
+<ownerDesignName>GlobalFastFoodsERD</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>7546C2E3-937E-01EB-8289-70EB2C134ABB</table>
+<fkeys>
+<fkeyID>216B40A9-7DEB-225A-57E8-62BD0B101619</fkeyID>
+<fkeyID>75F58A2A-6609-AFAD-D1FF-F3EF2D62321C</fkeyID>
+<fkeyID>EF3F1E07-F1B6-6858-CDC8-CBAB8A7C66D6</fkeyID>
+</fkeys>
+</FKArc>
